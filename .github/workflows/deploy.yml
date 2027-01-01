@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack the built site
-        run: for z in site3*.zip; do unzip -o "$z" -d public; done
+        run: for z in site4*.zip; do unzip -o "$z" -d public; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
